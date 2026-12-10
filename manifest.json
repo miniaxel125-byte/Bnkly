@@ -1,0 +1,20 @@
+{
+  "name": "Bankily App",
+  "short_name": "Bankily",
+  "start_url": "bankily.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#F8C915",
+  "icons": [
+    {
+      "src": "bkl.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "bkl.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
